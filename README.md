@@ -49,7 +49,6 @@ I enjoy learning by building projects, exploring system internals, and understan
 | [Libft](https://github.com/p5ych016/Libft-1337) | Recreating standard C library functions |
 | [ft_printf](https://github.com/p5ych016/ft_printf) | Implementing a custom printf function |
 | [get_next_line](https://github.com/p5ych016/get_next_line) | Reading files line by line using file descriptors |
-| [mini_task_manager](https://github.com/p5ych016/mini_task_manager) | Exploring task management and programming concepts |
 
 ---
 
